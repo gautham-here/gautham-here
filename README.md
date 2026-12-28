@@ -6,7 +6,7 @@
 
 <!-- Typing Effect -->
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=900&lines=Rank+1+%7C+ECE+%7C+VIT+Chennai;BS+Data+Science+%7C+IIT+Madras;AI+%7C+Embedded+Systems+%7C+VLSI+Design;From+Signal+to+Silicon%2C+Idea+to+Impact;Projects+%7C+Prototypes+%7C+Hackathons+%7C+Papers;Let’s+build+real-world+tech+that+solves+real-world+problems!" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=900&lines=Top+10+Rank Holder+%7C+ECE+%7C+VIT+Chennai;BS+Data+Science+%7C+IIT+Madras;AI+%7C+Embedded+Systems+%7C+VLSI+Design;From+Signal+to+Silicon%2C+Idea+to+Impact;Projects+%7C+Prototypes+%7C+Hackathons+%7C+Papers;Let’s+build+real-world+tech+that+solves+real-world+problems!" />
 </p>
 
 ---
