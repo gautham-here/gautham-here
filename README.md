@@ -53,15 +53,3 @@
 
 ---
 
-<!--
-
-## 🏁 Credits
-
-- ✨ Banner by [Freepik](https://www.freepik.com)
-- ⌨️ Typing effect from [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)
-- 🛠️ Skill icons via [skillicons.dev](https://skillicons.dev)
-- 🐍 Snake action via [Platane/snk](https://github.com/Platane/snk)
-
----
--->
-
